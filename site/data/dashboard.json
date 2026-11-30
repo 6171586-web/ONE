@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:50:19+08:00",
+  "generated_at": "2026-11-30T21:30:20+08:00",
   "fx": {
     "hkd_per_usd": "7.8",
     "source": "fallback 7.8",
@@ -1760,29 +1760,29 @@
         }
       },
       "summary": {
-        "trade_date": "2026-11-24",
-        "buyback_amount": "49925894.4",
-        "buyback_shares": "1888000",
+        "trade_date": "2026-11-30",
+        "buyback_amount": "9952439.2",
+        "buyback_shares": "374000",
         "buyback_currency": "HKD",
-        "daily_average_price_hkd": "26.4438",
-        "cumulative_amount_hkd": "4136096699.32",
-        "cumulative_shares": "161659000",
-        "average_price_hkd": "25.58531661905616142621196469",
-        "progress_ratio": "0.206804834966",
+        "daily_average_price_hkd": "26.6108",
+        "cumulative_amount_hkd": "4146049138.52",
+        "cumulative_shares": "162033000",
+        "average_price_hkd": "25.58768361086939080310800886",
+        "progress_ratio": "0.207302456926",
         "turnover_hkd": null,
         "buyback_turnover_ratio": null,
         "anomaly_note": "",
-        "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400743.pdf"
+        "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001289.pdf"
       },
       "combined_summary": {
-        "hkd_amount_usd": "530268807.6051282051282051282",
+        "hkd_amount_usd": "531544761.3487179487179487179",
         "us_amount_usd": null,
-        "total_amount_usd": "530268807.6051282051282051282",
+        "total_amount_usd": "531544761.3487179487179487179",
         "progress_ratio": null,
         "hk_share_ratio": null,
         "us_share_ratio": null,
         "combined_share_ratio": null,
-        "combined_shares": "161659000",
+        "combined_shares": "162033000",
         "share_base": null,
         "hkd_per_usd": "7.8",
         "fx_source": "fallback 7.8",
@@ -3198,6 +3198,21 @@
           "buyback_turnover_ratio": null,
           "anomaly_note": "",
           "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400743.pdf"
+        },
+        {
+          "trade_date": "2026-11-30",
+          "buyback_amount": "9952439.2",
+          "buyback_shares": "374000",
+          "buyback_currency": "HKD",
+          "daily_average_price_hkd": "26.6108",
+          "cumulative_amount_hkd": "4146049138.52",
+          "cumulative_shares": "162033000",
+          "average_price_hkd": "25.58768361086939080310800886",
+          "progress_ratio": "0.207302456926",
+          "turnover_hkd": null,
+          "buyback_turnover_ratio": null,
+          "anomaly_note": "",
+          "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001289.pdf"
         }
       ],
       "us_metrics": []
